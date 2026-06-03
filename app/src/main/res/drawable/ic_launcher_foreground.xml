@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Sparkles/Stars floating, symbolizing prosperity and "Broke No More" -->
+    <!-- Sparkle Top Left -->
+    <path
+        android:fillColor="#FFFBEB"
+        android:pathData="M 22,18 l 1,2.5 L 25.5,21.5 l -2.5,1 l -1,2.5 l -1,-2.5 l -2.5,-1 l 2.5,-1 Z" />
+
+    <!-- Sparkle Bottom Right -->
+    <path
+        android:fillColor="#FFFBEB"
+        android:pathData="M 88,78 l 1,2.5 L 91.5,81.5 l -2.5,1 l -1,2.5 l -1,-2.5 l -2.5,-1 l 2.5,-1 Z" />
+
+    <!-- Sparkle Top Right -->
+    <path
+        android:fillColor="#FFFBEB"
+        android:pathData="M 82,22 l 1.5,3.5 L 87,24 l -3.5,1.5 l -1.5,3.5 l -1.5,-3.5 l -3.5,-1.5 l 3.5,-1.5 Z" />
+
+    <!-- Sparkle Bottom Left -->
+    <path
+        android:fillColor="#FFFBEB"
+        android:pathData="M 18,74 l 1.5,3.5 L 23,76 l -3.5,1.5 l -1.5,3.5 l -1.5,-3.5 l -3.5,-1.5 l 3.5,-1.5 Z" />
+
+
+    <!-- ========= LEFT TORN HALF OF THE BANKNOTE ========= -->
+    <!-- Banknote base layer -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M 22,34 H 48 L 44,40 L 52,47 L 45,54 L 51,61 L 46,67 L 49,74 H 22 C 18.7,74 16,71.3 16,68 V 40 C 16,36.7 18.7,34 22,34 Z" />
+
+    <!-- Lighter decorative inner border -->
+    <path
+        android:fillColor="#A7F3D0"
+        android:pathData="M 22,37 H 45 L 41.5,41.5 L 48.5,47.5 L 42.5,53.5 L 47.5,60.5 L 43.5,65.5 L 46,71 H 22 C 20.3,71 19,69.7 19,68 V 40 C 19,38.3 20.3,37 22,37 Z" />
+
+    <!-- Left Medallion piece (split gold seal) -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M 47,44 A 10,10 0 0,0 47,64 L 45,61 L 48,54 L 44,47 Z" />
+
+    <!-- Dollar sign in the left half -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 28.5,45 h 1 v 2.5 C 30,47.8 32,48.5 32,50.5 h -2 c 0,-1 -1,-1 -1,-1 s -1,0 -1,0.5 s 1,1 2,1.5 c 1.5,0.8 2,1.8 2,3 s -1.5,2.5 -3,2.5 v 2.5 h -1 v -2.5 C 27,58.2 25,57.5 25,55.5 h 2 c 0,1 1,1 1,1 s 1,0 1,-0.5 s -1,-1 -2,-1.5 c -1.5,-0.8 -2,-1.8 -2,-3 s 1.5,-2.5 3,-2.5 z" />
+
+    <!-- Left side small decorative star watermarks -->
+    <path
+        android:fillColor="#047857"
+        android:pathData="M 21,41 l 0.5,1 L 22.5,40.5 l -1,0.5 Z" />
+    <path
+        android:fillColor="#047857"
+        android:pathData="M 21,67 l 0.5,1 L 22.5,66.5 l -1,0.5 Z" />
+
+
+    <!-- ========= RIGHT TORN HALF OF THE BANKNOTE ========= -->
+    <!-- Banknote base layer -->
+    <path
+        android:fillColor="#059669"
+        android:pathData="M 56,34 H 86 C 89.3,34 92,36.7 92,40 V 68 C 92,71.3 89.3,74 86,74 H 55 L 51,67 L 56,61 L 50,54 L 57,47 L 51,40 L 56,34 Z" />
+
+    <!-- Lighter decorative inner border -->
+    <path
+        android:fillColor="#6EE7B7"
+        android:pathData="M 59,37 H 86 C 87.7,37 89,38.3 89,40 V 68 C 89,69.7 87.7,71 86,71 H 58 L 54,65.5 L 58,60.5 L 53,53.5 L 59,47.5 L 54,41.5 L 58,37 Z" />
+
+    <!-- Right Medallion piece (split gold seal) -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M 53,44 L 55,47 L 51,54 L 54,61 L 52,64 A 10,10 0 0,0 53,44 Z" />
+
+    <!-- "100" in right half of the bill -->
+    <!-- Digit 1 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 64,50 L 66,48 H 68 V 60 H 65 V 52 Z" />
+    <!-- First Digit 0 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 72,48 C 70,48 70,60 72,60 C 74,60 74,48 72,48 Z" />
+    <path
+        android:fillColor="#059669"
+        android:pathData="M 72,51 C 71.5,51 71.5,57 72,57 C 72.5,57 72.5,51 72,51 Z" />
+    <!-- Second Digit 0 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 77,48 C 75,48 75,60 77,60 C 79,60 79,48 77,48 Z" />
+    <path
+        android:fillColor="#059669"
+        android:pathData="M 77,51 C 76.5,51 76.5,57 77,57 C 77.5,57 77.5,51 77,51 Z" />
+
+    <!-- Right side small decorative star watermarks -->
+    <path
+        android:fillColor="#047857"
+        android:pathData="M 86,41 l 0.5,1 L 87.5,40.5 l -1,0.5 Z" />
+    <path
+        android:fillColor="#047857"
+        android:pathData="M 86,67 l 0.5,1 L 87.5,66.5 l -1,0.5 Z" />
+</vector>
